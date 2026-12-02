@@ -10,7 +10,7 @@ Senior Software Engineer at Elastic, Go Code Owner, and open source contributor 
 
 [Independent research](https://orcid.org/0009-0000-0032-3262) on hidden stellar companions, eclipsing binaries and transit detection, combining stellar photometry and astrometry from TESS, Gaia and other sky surveys.
 
-- HD 170312 is a bright eclipsing binary with a period of 69 or 138 days ([preprint](https://doi.org/10.5281/zenodo.24285757), [code](https://github.com/mauri870/hd170312))
+- HD 170312 is a bright eclipsing binary with a period of 68.95 days ([preprint](https://doi.org/10.5281/zenodo.24285757), [code](https://github.com/mauri870/hd170312))
 - BD+66 1046: a red giant eclipsed by an M dwarf in a 28.3-day Gaia DR3 orbit ([preprint](https://doi.org/10.5281/zenodo.24193563))
 - Parallel Search for Alien Worlds: GPU-Accelerated BLS and TLS for Exoplanet Transit Detection ([preprint](https://github.com/mauri870/transitgpu/blob/main/paper/main.pdf), [code](https://github.com/mauri870/transitgpu))
 - wobbler models orbital motion and its impact on Gaia astrometric solutions ([code](https://github.com/mauri870/wobbler))
