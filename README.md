@@ -14,6 +14,7 @@ Senior Software Engineer at Elastic, Go Code Owner, and open source contributor 
 - BD+66 1046: a red giant eclipsed by an M dwarf in a 28.3-day Gaia DR3 orbit ([preprint](https://doi.org/10.5281/zenodo.24193563))
 - TIC 280866395: an eclipsing low-mass binary weighed with its Gaia DR4 astrometric orbit ([preprint](https://doi.org/10.5281/zenodo.24987179))
 - EC 22081−1916: a fast-rotating hot subdwarf with a cool companion and a 979-day Gaia orbit ([preprint](https://doi.org/10.5281/zenodo.24987285))
+- planetes finds faint moving objects in astronomical image series by shift-and-stack ([code](https://github.com/mauri870/planetes))
 - Parallel Search for Alien Worlds: GPU-Accelerated BLS and TLS for Exoplanet Transit Detection ([preprint](https://github.com/mauri870/transitgpu/blob/main/paper/main.pdf), [code](https://github.com/mauri870/transitgpu))
 - wobbler models orbital motion and its impact on Gaia astrometric solutions ([code](https://github.com/mauri870/wobbler))
 - velociraptor: A fast GPU drop-in for TRICERATOPS that estimates whether a transit comes from an exoplanet or a false positive, with an exact transit light curve. ([preprint](https://github.com/mauri870/velociraptor/blob/main/paper/main.pdf), [code](https://github.com/mauri870/velociraptor))
