@@ -10,6 +10,7 @@ Senior Software Engineer at Elastic, Go Code Owner, and open source contributor 
 
 [Independent research](https://orcid.org/0009-0000-0032-3262) on hidden stellar companions, eclipsing binaries and transit detection, combining stellar photometry and astrometry from TESS, Gaia and other sky surveys.
 
+- J223715.04-013702.3: a supernova of August 2011 in a BOSS galaxy spectrum consistent with Type Ia ([preprint](https://doi.org/10.5281/zenodo.25331610))
 - HD 170312 is a bright eclipsing binary with a period of 68.95 days ([preprint](https://doi.org/10.5281/zenodo.24807932), [code](https://github.com/mauri870/hd170312))
 - BD+66 1046: a red giant eclipsed by an M dwarf in a 28.3-day Gaia DR3 orbit ([preprint](https://doi.org/10.5281/zenodo.24193563))
 - TIC 280866395: an eclipsing low-mass binary weighed with its Gaia DR4 astrometric orbit ([preprint](https://doi.org/10.5281/zenodo.24987179))
