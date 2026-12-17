@@ -8,19 +8,24 @@ Senior Software Engineer at Elastic, Go Code Owner, and open source contributor 
 
 ## Astrophysics
 
-[Independent research](https://orcid.org/0009-0000-0032-3262) on hidden stellar companions, eclipsing binaries and transit detection, combining stellar photometry and astrometry from TESS, Gaia and other sky surveys.
+I'm an [independent researcher](https://orcid.org/0009-0000-0032-3262) working at the intersection of astrophysics and high-performance computing. I search astronomical archives for overlooked discoveries, from hidden stellar companions and eclipsing binaries to supernovae and minor planets. I also develop open-source, GPU-accelerated software for astronomical discovery.
+
+### Research
 
 - J223715.04-013702.3: a supernova of August 2011 in a BOSS galaxy spectrum consistent with Type Ia ([preprint](https://doi.org/10.5281/zenodo.25331610))
+- Two uncatalogued moving objects in Nancy Grace Roman Space Telescope commissioning images ([preprint](https://doi.org/10.5281/zenodo.25047554))
+- (41555) 2000 RT53: a precovery image from 1995 ([preprint](https://doi.org/10.5281/zenodo.25201306))
+- EC 22081−1916: a fast-rotating hot subdwarf with a cool companion and a 979-day Gaia orbit ([preprint](https://doi.org/10.5281/zenodo.24987285))
+- TIC 280866395: an eclipsing low-mass binary weighed with its Gaia DR4 astrometric orbit ([preprint](https://doi.org/10.5281/zenodo.24987179))
 - HD 170312 is a bright eclipsing binary with a period of 68.95 days ([preprint](https://doi.org/10.5281/zenodo.24807932), [code](https://github.com/mauri870/hd170312))
 - BD+66 1046: a red giant eclipsed by an M dwarf in a 28.3-day Gaia DR3 orbit ([preprint](https://doi.org/10.5281/zenodo.24193563))
-- TIC 280866395: an eclipsing low-mass binary weighed with its Gaia DR4 astrometric orbit ([preprint](https://doi.org/10.5281/zenodo.24987179))
-- EC 22081−1916: a fast-rotating hot subdwarf with a cool companion and a 979-day Gaia orbit ([preprint](https://doi.org/10.5281/zenodo.24987285))
-- (41555) 2000 RT53: a precovery image from 1995 ([preprint](https://doi.org/10.5281/zenodo.25201306))
-- Two uncatalogued moving objects in Nancy Grace Roman Space Telescope commissioning images ([preprint](https://doi.org/10.5281/zenodo.25047554))
-- Planetes finds faint moving objects in astronomical image series by shift-and-stack ([code](https://github.com/mauri870/planetes))
-- Parallel Search for Alien Worlds: GPU-Accelerated BLS and TLS for Exoplanet Transit Detection ([preprint](https://github.com/mauri870/transitgpu/blob/main/paper/main.pdf), [code](https://github.com/mauri870/transitgpu))
-- Wobbler models orbital motion and its impact on Gaia astrometric solutions ([code](https://github.com/mauri870/wobbler))
-- Velociraptor: A fast GPU drop-in for TRICERATOPS that estimates whether a transit comes from an exoplanet or a false positive, with an exact transit light curve. ([preprint](https://github.com/mauri870/velociraptor/blob/main/paper/main.pdf), [code](https://github.com/mauri870/velociraptor))
+
+### Software
+
+- **Planetes**: GPU-accelerated shift-and-stack searches for faint moving objects in astronomical image sequences. ([code](https://github.com/mauri870/planetes))
+- **TransitGPU**: GPU-accelerated BLS and TLS algorithms for exoplanet transit detection. ([preprint](https://github.com/mauri870/transitgpu/blob/main/paper/main.pdf), [code](https://github.com/mauri870/transitgpu))
+- **Wobbler**: Models orbital motion and its impact on Gaia astrometric solutions. ([code](https://github.com/mauri870/wobbler))
+- **Velociraptor**: A GPU-accelerated drop-in replacement for TRICERATOPS that estimates exoplanet transit false-positive probabilities using exact transit light curves. ([preprint](https://github.com/mauri870/velociraptor/blob/main/paper/main.pdf), [code](https://github.com/mauri870/velociraptor))
 
 ## Go / Golang
 
