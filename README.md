@@ -13,6 +13,7 @@ I'm an [independent researcher](https://orcid.org/0009-0000-0032-3262) working a
 ### Research
 
 - J223715.04-013702.3: a supernova of August 2011 in a BOSS galaxy spectrum consistent with Type Ia ([preprint](https://doi.org/10.5281/zenodo.25331610))
+- Gaia DR4 5101004774810115328: a possible CSM-interacting supernova ([preprint](https://doi.org/10.5281/zenodo.25432435))
 - Two uncatalogued moving objects in Nancy Grace Roman Space Telescope commissioning images ([preprint](https://doi.org/10.5281/zenodo.25047554))
 - (41555) 2000 RT53: a precovery image from 1995 ([preprint](https://doi.org/10.5281/zenodo.25201306))
 - EC 22081−1916: a fast-rotating hot subdwarf with a cool companion and a 979-day Gaia orbit ([preprint](https://doi.org/10.5281/zenodo.24987285))
