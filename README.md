@@ -12,9 +12,10 @@ I'm an [independent researcher](https://orcid.org/0009-0000-0032-3262) working a
 
 ### Research
 
-- J223715.04-013702.3: a supernova of August 2011 in a BOSS galaxy spectrum consistent with Type Ia ([preprint](https://doi.org/10.5281/zenodo.25331610))
+- Gaia DR4 4564082117047450624: a supernova candidate of June 2017 with a peak of magnitude 18 ([preprint](https://doi.org/10.5281/zenodo.25512687))
 - 4XMM J052858.4−670946: a candidate 97.84 s X-ray pulsar in a Be/X-ray binary in the Large Magellanic Cloud ([preprint](https://doi.org/10.5281/zenodo.25460313))
 - Gaia DR4 5101004774810115328: a possible CSM-interacting supernova ([preprint](https://doi.org/10.5281/zenodo.25432435))
+- J223715.04-013702.3: a supernova of August 2011 in a BOSS galaxy spectrum consistent with Type Ia ([preprint](https://doi.org/10.5281/zenodo.25331610))
 - CXOU J125058.1−063407: a fast X-ray transient candidate near NGC 4731 ([preprint](https://doi.org/10.5281/zenodo.25432926))
 - Two uncatalogued moving objects in Nancy Grace Roman Space Telescope commissioning images ([preprint](https://doi.org/10.5281/zenodo.25047554))
 - (41555) 2000 RT53: a precovery image from 1995 ([preprint](https://doi.org/10.5281/zenodo.25201306))
