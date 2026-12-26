@@ -12,6 +12,7 @@ I'm an [independent researcher](https://orcid.org/0009-0000-0032-3262) working a
 
 ### Research
 
+- Gaia DR4: a catalogue of 3,597 transient candidates away from the Galactic plane ([preprint](https://doi.org/10.5281/zenodo.25661024))
 - Gaia DR4 4564082117047450624: a supernova candidate of June 2017 with a peak of magnitude 18 ([preprint](https://doi.org/10.5281/zenodo.25512687))
 - AT 2018arz: a Type II supernova in a MaNGA spectrum of April 2018 ([preprint](https://doi.org/10.5281/zenodo.25561202))
 - 4XMM J052858.4−670946: a candidate 97.84 s X-ray pulsar in a Be/X-ray binary in the Large Magellanic Cloud ([preprint](https://doi.org/10.5281/zenodo.25460313))
